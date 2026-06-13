@@ -1,0 +1,8 @@
+{
+  "name": "WorldExplorer",
+  "description": "A detailed world country exploration atlas with region filters, multi-property sorting, favorite bookmarks, and beautiful dark mode toggles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
